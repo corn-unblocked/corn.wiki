@@ -2,7 +2,7 @@
 
 Corn is a simple website that mirrors the content of other websites with `<iframe>` and `<embed>`. Its primary purpose is admittingly to circumvent GoGuardian, but in making this I have learned a lot about HTML, CSS, JavaScript (unfortunately), Git, and the DNS.
 
-Here are some URLs other than the [GitHub default URL](https://zeroxoneafour.github.io/corn) -
+Here are some URLs other than the [GitHub default URL](https://zeroxoneafour.github.io/corn/) -
 * [www.hotcorn.ga](https://www.hotcorn.ga)
 * [www.wetcorn.tk](https://www.wetcorn.tk)
 * [www.hardcorn.ml](https://www.hardcorn.ml)
